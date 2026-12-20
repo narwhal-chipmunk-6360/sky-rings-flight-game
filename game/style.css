@@ -1,0 +1,17 @@
+html,body{margin:0;height:100%;background:#07182e;overflow:hidden;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  #wrap{position:fixed;inset:0}
+  canvas{display:block;width:100%;height:100%}
+  #hud{position:absolute;inset:0;pointer-events:none;color:#eaf6ff}
+  .panel{position:absolute;background:rgba(4,24,44,.55);border:1px solid rgba(140,220,255,.45);border-radius:12px;padding:10px 14px;backdrop-filter:blur(3px)}
+  #stats{top:16px;left:16px;font-size:15px;line-height:1.55;min-width:170px}
+  #stats b{color:#8cdcff;font-weight:600}
+  #mission{top:16px;right:16px;text-align:right;font-size:15px;line-height:1.55}
+  #msg{left:50%;top:18%;transform:translateX(-50%);text-align:center;font-size:20px;font-weight:650;letter-spacing:.02em;display:none}
+  #help{bottom:88px;left:50%;transform:translateX(-50%);font-size:13.5px;white-space:nowrap;color:#cfeaff}
+  #bar{width:170px;height:8px;background:rgba(255,255,255,.18);border-radius:99px;margin-top:4px;overflow:hidden}
+  #fuel{height:100%;width:100%;background:linear-gradient(90deg,#ffb340,#ffd76a);border-radius:99px}
+  #start{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:radial-gradient(ellipse at 50% 65%,rgba(20,90,160,.25),rgba(3,16,34,.72));pointer-events:auto;text-align:center;color:#fff}
+  #start h1{margin:0;font-size:54px;letter-spacing:.04em;text-shadow:0 4px 24px rgba(0,160,255,.55)}
+  #start p{margin:0;font-size:16.5px;color:#d6efff;max-width:560px;line-height:1.6;padding:0 20px}
+  #start button{pointer-events:auto;font-size:18px;font-weight:700;color:#04263f;background:linear-gradient(180deg,#ffe082,#ffb340);border:0;border-radius:99px;padding:13px 38px;cursor:pointer;box-shadow:0 6px 22px rgba(255,170,40,.45)}
+  #start button:hover{filter:brightness(1.07)}
