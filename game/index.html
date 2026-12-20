@@ -1,34 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sky Rings — Flight Game</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sky Rings — a valley flight game</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="wrap">
-  <canvas id="cv"></canvas>
-  <div id="hud">
-    <div class="panel" id="stats">
-      <div><b>ALT</b> <span id="alt">0</span> m &nbsp; <b>SPD</b> <span id="spd">0</span> km/h</div>
-      <div><b>HDG</b> <span id="hdg">000</span>° &nbsp; <b>THR</b> <span id="thr">0</span>%</div>
-      <div><b>FUEL</b><div id="bar"><div id="fuel"></div></div></div>
-    </div>
-    <div class="panel" id="mission">
-      <div>🎯 Rings <b id="rings">0 / 8</b></div>
-      <div>Score <b id="score">0</b></div>
-      <div id="wind">Wind calm</div>
-    </div>
-    <div class="panel" id="msg"></div>
-    <div class="panel" id="help">← → / A D steer &nbsp;·&nbsp; ↑ ↓ / W S climb &amp; dive &nbsp;·&nbsp; Shift / Ctrl throttle &nbsp;·&nbsp; Space brake &nbsp;·&nbsp; mouse steers too</div>
-    <div id="start">
+  <main id="stage">
+    <canvas id="scene"></canvas>
+
+    <section id="hud" aria-label="Flight instruments">
+      <div class="card" id="telemetry">
+        <p><strong>ALT</strong> <span id="alt">0</span> m&nbsp;&nbsp;<strong>SPD</strong> <span id="spd">0</span> km/h</p>
+        <p><strong>HDG</strong> <span id="hdg">000</span>°&nbsp;&nbsp;<strong>THR</strong> <span id="thr">0</span>%</p>
+        <p><strong>FUEL</strong></p>
+        <div id="fuel-track"><div id="fuel-fill"></div></div>
+        <p id="stall" hidden>⚠ STALL — nose down, add power</p>
+      </div>
+
+      <div class="card" id="mission">
+        <p>🎯 Rings <strong id="rings">0 / 8</strong></p>
+        <p>Score <strong id="score">0</strong></p>
+        <p id="wind">Wind calm</p>
+      </div>
+
+      <div class="card" id="banner" hidden></div>
+      <div class="card" id="keys">← → / A D steer · ↑ ↓ / W S climb &amp; dive · Shift / Ctrl throttle · Space brake · P pause · mouse steers too</div>
+    </section>
+
+    <section id="briefing">
       <h1>✈ SKY RINGS</h1>
-      <p>Fly through all 8 golden rings over the valley, watch your fuel, then land gently on the runway ahead. Arrow keys or mouse to steer, Shift / Ctrl for throttle.</p>
-      <button id="go">Take off</button>
-    </div>
-  </div>
-</div>
-<script src="game.js"></script>
+      <p>Thread all 8 golden rings above the valley, keep an eye on fuel and
+         stall speed, then put her down gently on the runway ahead.</p>
+      <p class="hint">Arrow keys or mouse to steer · Shift / Ctrl for throttle · P pauses</p>
+      <button id="takeoff" type="button">Take off</button>
+    </section>
+  </main>
+  <script src="game.js"></script>
 </body>
 </html>
